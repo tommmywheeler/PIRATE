@@ -2,7 +2,7 @@
 
 A 3D sea pirate adventure drawn like an inked comic. It runs in the browser with three.js and has no build step.
 
-Play it at https://tommmywheeler.github.io/pirate/
+Play it at https://tommmywheeler.github.io/PIRATE/
 
 Sail your ship, fight with cannons, board other ships, dig up treasure and look after your crew. It works with a keyboard and mouse, touch or an Xbox controller. Your game saves in your browser.
 
