@@ -23,4 +23,3 @@ GitHub Pages serves the `main` branch (Settings > Pages > Deploy from a branch >
 - `index.html` is the page, the menus and the styles.
 - `game.js` is the whole game.
 - `three.module.min.js` is three.js 0.170.0 (MIT licence, in `three.LICENSE.txt`).
-- The Barlow Semi Condensed and Grenze Gotisch typefaces are built into `index.html` (Open Font License, in `fonts.LICENSE.txt`).
